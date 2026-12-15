@@ -8,6 +8,46 @@
   },
   "produtos": [
     {
+      "id": "21-micro-ondas-philco",
+      "nome": "Micro-ondas Philco 33L PMO39B Limpa Fácil",
+      "detalhe": "1400W, 127V, branco",
+      "nicho": "Casa",
+      "preco": 419.99,
+      "preco_internet": 527.89,
+      "estoque": 1,
+      "foto": "img/21-micro-ondas-philco.jpg",
+      "palavras": [
+        "micro-ondas",
+        "microondas",
+        "forno",
+        "philco",
+        "pmo39b",
+        "33 litros",
+        "cozinha"
+      ],
+      "vendido": false
+    },
+    {
+      "id": "22-cetaphil-skin-activator",
+      "nome": "Cetaphil Skin Activator 473 ml",
+      "detalhe": "Loção hidratante e firmadora, a da tampa cinza",
+      "nicho": "Beleza",
+      "preco": 99.99,
+      "preco_internet": 159.33,
+      "estoque": 1,
+      "foto": "img/22-cetaphil-skin-activator.jpg",
+      "palavras": [
+        "cetaphil",
+        "hidratante",
+        "loção",
+        "firmadora",
+        "skin activator",
+        "skincare",
+        "pele"
+      ],
+      "vendido": false
+    },
+    {
       "id": "20-kit-parafusadeira-lith",
       "nome": "Kit ferramentas LiTH + parafusadeira 12V",
       "detalhe": "2 baterias, maleta com martelo, alicate, chave inglesa, chaves de fenda, trena, brocas, bits e soquetes",
