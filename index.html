@@ -53,6 +53,9 @@ h2{font:22px/1.1 Anton,Impact,sans-serif;margin:0;text-transform:uppercase}
 .now small{font:800 11px Inter,sans-serif;display:block;letter-spacing:.3px}
 .zap{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin-top:10px;background:var(--g);color:var(--w);border:3px solid var(--k);border-radius:12px;font-weight:800;text-decoration:none}
 .zap svg{width:20px;height:20px;fill:currentColor}
+.card.out .ph img{filter:grayscale(.9) contrast(.95);opacity:.75}
+.card.out .st,.card.out .stl{background:#555}
+.card.out .now{background:#555}
 .empty{background:var(--w);border:3px solid var(--k);border-radius:18px;padding:24px;font-weight:600;text-align:center}
 .empty button{margin-top:12px}
 footer{background:var(--k);color:var(--w)}
@@ -120,7 +123,8 @@ const st={q:'',ord:'dest'};
 try{const s=JSON.parse(localStorage.getItem('pl-cat')||'{}');if(s.ord)st.ord=s.ord}catch(e){}
 $('#ord').value=st.ord;
 function zap(p){
-  const t=p?`Olá! Vi no catálogo da ${loja.nome||'Promo Lavras'} e quero o ${p.nome} (${brl(p.preco)}). Ainda tem?`:`Olá! Vi o catálogo da ${loja.nome||'Promo Lavras'} e queria tirar uma dúvida.`;
+  const fora=p&&Number(p.estoque)<=0&&p.estoque!==null&&p.estoque!=='';
+  const t=fora?`Olá! Vi no catálogo da ${loja.nome||'Promo Lavras'} o ${p.nome} (${brl(p.preco)}), que está sem estoque. Me avisa quando chegar?`:p?`Olá! Vi no catálogo da ${loja.nome||'Promo Lavras'} e quero o ${p.nome} (${brl(p.preco)}). Ainda tem?`:`Olá! Vi o catálogo da ${loja.nome||'Promo Lavras'} e queria tirar uma dúvida.`;
   return `https://wa.me/${encodeURIComponent(loja.whatsapp||'')}?text=${encodeURIComponent(t)}`;
 }
 function chips(){
@@ -129,14 +133,14 @@ function chips(){
   $('#chips').innerHTML=all.map(([n,c])=>`<button class="chip" type="button" data-n="${esc(n)}" aria-pressed="${n===nicho}">${esc(n)}<span>${c}</span></button>`).join('');
 }
 function card(p){
-  const est=Number(p.estoque)||1;
-  const stl=est>1?`Últimas ${est} unidades`:'Última unidade';
+  const n=Number(p.estoque),est=Number.isFinite(n)&&p.estoque!==null&&p.estoque!==''?n:1,out=est<=0;
+  const stl=out?'Sem estoque':est>1?`Últimas ${est} unidades`:'Última unidade';
   const old=Number(p.preco_internet)>Number(p.preco)?`<div class="old">Preço na internet<br><s>${esc(brl(p.preco_internet))}</s></div>`:'<div></div>';
-  return `<article class="card">
+  return `<article class="card${out?' out':''}">
     <div class="ph"><img src="${esc(p.foto)}" alt="${esc(p.nome)}" loading="lazy"><span class="st">${esc(stl)}</span>${p.nicho?`<span class="ni">${esc(p.nicho)}</span>`:''}</div>
     <div class="bd"><span class="stl">${esc(stl)}${p.nicho?` <b>· ${esc(p.nicho)}</b>`:''}</span><h2>${esc(p.nome)}</h2>${p.detalhe?`<p class="de">${esc(p.detalhe)}</p>`:''}
       <div class="pr">${old}<div class="now"><small>PREÇO PROMO</small>${esc(brl(p.preco))}</div></div>
-      <a class="zap" href="${esc(zap(p))}" target="_blank" rel="noopener">${zapIcon}Quero este</a>
+      <a class="zap" href="${esc(zap(p))}" target="_blank" rel="noopener">${zapIcon}${out?'Avise-me quando chegar':'Quero este'}</a>
     </div></article>`;
 }
 function render(){

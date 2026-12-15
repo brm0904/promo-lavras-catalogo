@@ -33,7 +33,7 @@ Cada produto é um bloco assim:
 - **Mudar preço:** troque o número em `preco`. Use ponto para centavos (`49.9`), sem `R$`.
 - **Preço na internet:** número em `preco_internet`, ou `null` para não mostrar. Só aparece se for maior que o preço Promo.
 - **Vendeu:** mude `"vendido": false` para `"vendido": true`. O produto some do catálogo (e você pode voltar depois).
-- **Estoque:** `1` mostra "Última unidade"; `2` ou mais mostra "Últimas N unidades".
+- **Estoque:** `1` mostra "Última unidade"; `2` ou mais mostra "Últimas N unidades"; `0` deixa a foto em preto e branco, mostra "Sem estoque" e o botão vira "Avise-me quando chegar" (também abre o WhatsApp).
 - **Nicho:** qualquer texto. Os botões de filtro são criados sozinhos a partir dos nichos usados.
 - **Palavras:** termos extras para a busca (apelidos, marca, uso). A busca ignora acentos.
 - **Produto novo:** copie um bloco inteiro, cole depois de outro, troque os dados e o `id`, e coloque a foto em `img/`.
