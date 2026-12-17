@@ -8,6 +8,28 @@
   },
   "produtos": [
     {
+      "id": "23-microfone-jbl-quantum-stream",
+      "nome": "Microfone JBL Quantum Stream Wireless",
+      "detalhe": "Lapela sem fio, USB-C. Novo, lacrado e com garantia",
+      "nicho": "Eletrônicos",
+      "preco": 229.99,
+      "preco_internet": 331.19,
+      "estoque": 1,
+      "foto": "img/23-microfone-jbl-quantum-stream.jpg",
+      "palavras": [
+        "microfone",
+        "lapela",
+        "jbl",
+        "quantum",
+        "stream",
+        "sem fio",
+        "usb-c",
+        "gravação",
+        "live"
+      ],
+      "vendido": false
+    },
+    {
       "id": "21-micro-ondas-philco",
       "nome": "Micro-ondas Philco 33L PMO39B Limpa Fácil",
       "detalhe": "1400W, 127V, branco",
