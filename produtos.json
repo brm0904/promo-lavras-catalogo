@@ -8,6 +8,56 @@
   },
   "produtos": [
     {
+      "id": "25-memoria-ram-sp-16gb-ddr4",
+      "nome": "Memória RAM Silicon Power 16GB (2x8GB) DDR4 3200MHz",
+      "detalhe": "Kit com 2 pentes de 8GB para PC (desktop), CL22. Novo, lacrado",
+      "nicho": "Eletrônicos",
+      "preco": 399.99,
+      "preco_internet": 767.81,
+      "estoque": 2,
+      "foto": "img/25-memoria-ram-sp-16gb-ddr4.jpg",
+      "palavras": [
+        "memoria",
+        "memória",
+        "ram",
+        "ddr4",
+        "16gb",
+        "8gb",
+        "3200",
+        "silicon power",
+        "pc",
+        "computador",
+        "desktop",
+        "upgrade"
+      ],
+      "vendido": false
+    },
+    {
+      "id": "26-ssd-sp-ud90-500gb",
+      "nome": "SSD Silicon Power UD90 500GB NVMe M.2",
+      "detalhe": "M.2 2280, PCIe Gen4 x4 NVMe. 5 anos de garantia. Novo, lacrado",
+      "nicho": "Eletrônicos",
+      "preco": 379.99,
+      "preco_internet": 730.56,
+      "estoque": 2,
+      "foto": "img/26-ssd-sp-ud90-500gb.jpg",
+      "palavras": [
+        "ssd",
+        "nvme",
+        "m.2",
+        "m2",
+        "500gb",
+        "silicon power",
+        "ud90",
+        "pcie",
+        "gen4",
+        "pc",
+        "notebook",
+        "armazenamento"
+      ],
+      "vendido": false
+    },
+    {
       "id": "24-clinique-moisture-surge",
       "nome": "Creme Clinique Moisture Surge 100H",
       "detalhe": "Hidratante facial em gel com aloe e ácido hialurônico. Novo, na caixa",
