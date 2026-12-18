@@ -8,6 +8,28 @@
   },
   "produtos": [
     {
+      "id": "24-clinique-moisture-surge",
+      "nome": "Creme Clinique Moisture Surge 100H",
+      "detalhe": "Hidratante facial em gel com aloe e ácido hialurônico. Novo, na caixa",
+      "nicho": "Beleza",
+      "preco": 89.9,
+      "preco_internet": 198.9,
+      "estoque": 2,
+      "foto": "img/24-clinique-moisture-surge.jpg",
+      "palavras": [
+        "clinique",
+        "moisture surge",
+        "hidratante",
+        "creme",
+        "gel",
+        "facial",
+        "skincare",
+        "ácido hialurônico",
+        "pele"
+      ],
+      "vendido": false
+    },
+    {
       "id": "23-microfone-jbl-quantum-stream",
       "nome": "Microfone JBL Quantum Stream Wireless",
       "detalhe": "Lapela sem fio, USB-C. Novo, lacrado e com garantia",
